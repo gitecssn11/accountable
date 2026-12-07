@@ -16,7 +16,7 @@ Accountable is a business management system: a sales CRM that will grow into a f
 - **Deals**: the potential sales, with each one's stage, value and close date. Open one to see its details and its timeline. A deal still open after its expected close date stands out, in the table and on its pipeline card.
 - **Pipeline**: the deals as cards on a board, one column per stage. Drag a card to another column to change the deal's stage, or within a column to change its place; a card can be dropped anywhere in a column, and it stays where it was dropped. A new deal can be added straight into a column, at that stage. The board shows the total value and expected revenue of the deals still open, each column shows its own, and the figures change as soon as a card moves.
 
-Every table has a search box, columns you can sort by clicking their headings, a way to add a new record, and edit and delete on each row. That's how we add a new deal, a new lead or a new customer. Deleting asks first, and says what will happen to the records linked to the one being deleted.
+Every table has a search box, columns you can sort by clicking their headings, a way to add a new record, and edit and delete on each row. That's how we add a new deal, a new lead or a new customer. Deleting asks first and explains the effect on linked records. Deletion is blocked while linked records remain; the user must remove those links or records first.
 
 From any contact or deal you can log an activity (a note, call or email) and give it a follow-up date. A follow-up shows on the dashboard as a task until it's marked done. Activities can be edited and deleted too. When a deal moves to another stage, including Won or Lost, an entry such as "Moved from Proposal to Negotiation" appears in its timeline and in the dashboard's recent activity by itself.
 
@@ -38,12 +38,14 @@ The look follows Accountable's brand guidelines, which take priority over any ge
 ## Affected users and systems
 
 - One salesperson, using Accountable on their own computer every day. The rest of the sales team joins later.
+- The app and its data are for use on that computer only; other computers cannot connect to it.
 - No other systems are involved yet.
 
 ## Constraints
 
 - The technology in `docs/TECH_STACK.md`.
 - It runs locally with one documented command that works on Mac, Linux and Windows, and needs no internet connection to use.
+- The local app is not exposed for use over a network; the MVP has no backup or sync service.
 - Every change is kept: it's still there after a browser refresh, and every time the app starts it shows every change made before.
 - One documented command resets the data to the sample data, to start again from scratch.
 - Not in the MVP: sign-in, user accounts or several users; a dark mode or a layout for phones; AI features; email, calendar or phone integrations; currencies other than US dollars; reports beyond the dashboard; tags or custom fields; changing the pipeline stages; importing or exporting data.

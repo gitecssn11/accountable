@@ -1,1 +1,1 @@
-The project has not yet started.
+The project has not yet started. The MVP intent has been reviewed and clarified: use is limited to the local computer, deletion is blocked while linked records remain, and the existing success criteria define when the MVP is useful.
